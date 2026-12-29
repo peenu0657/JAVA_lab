@@ -20,16 +20,8 @@ java MemoryDemo
 ```
 
 ## Output
-```
-Hello Developers
-1 Meena
-2 Ravi
-1 Meena
-s1 == s3 : true
-s1 == s2 : false
-s2 = null
-Objects created: 2
-```
+<img width="878" height="356" alt="Screenshot 2026-12-29 145427" src="https://github.com/user-attachments/assets/435cce10-2d80-4a36-a3ae-428eb4cd1d70" />
+
 
 ## Result
 The program was compiled and run, and its stack and heap usage was traced.
