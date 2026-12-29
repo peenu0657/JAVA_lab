@@ -14,8 +14,9 @@ javac Book.java
 java Book
 ```
 
+
 ## Output
-```
+
 <img width="932" height="395" alt="Screenshot 2026-12-29 142826" src="https://github.com/user-attachments/assets/311b1e50-baaa-4c8b-b33e-5d5035798b43" />
 
 
