@@ -16,29 +16,10 @@ java BankDemo
 ```
 
 ## Output
-```
-Current Balance: 10000.0
-Deposited: 100
-Current Balance: 10100.0
-Withdrawn: 100
-Current Balance: 10000.0
-Before interest added:
-Current Balance: 10000.0
-After interest added:
-Current Balance: 10500.0
 
---- Test Cases ---
-Withdrawal not possible
-PASS: Overdraw rejected
-Withdrawal not possible
-PASS: Negative withdrawal rejected
-Invalid Amount
-PASS: Negative deposit rejected
-Invalid Balance
-PASS: Negative balance rejected
-Invalid Balance
-PASS: NaN balance rejected
-```
+<img width="869" height="460" alt="Screenshot 2026-12-29 150057" src="https://github.com/user-attachments/assets/ecc34b83-4a5f-48c0-852c-bc9527255f30" />
+
+
 
 ## Result
 The balance could not be made negative through any of the tested operations.
