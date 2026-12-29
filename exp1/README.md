@@ -16,24 +16,9 @@ java Book
 
 ## Output
 ```
-Book 1:
-unknown
-unknown
-299.0
-Reading a Book
-Closing a Book
-available
+<img width="932" height="395" alt="Screenshot 2026-12-29 142826" src="https://github.com/user-attachments/assets/311b1e50-baaa-4c8b-b33e-5d5035798b43" />
 
-Book 2:
-test1
-abc
-299.0
 
-Book 3:
-Python
-James
-500.0
-```
 
 ## Result
 Constructor overloading was demonstrated successfully.
